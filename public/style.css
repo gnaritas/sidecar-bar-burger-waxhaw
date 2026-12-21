@@ -52,6 +52,7 @@ nav.links a:hover{color:var(--brass);border-color:var(--rule);text-decoration:no
 section.band{padding:64px 0;border-top:1px solid var(--rule)}
 section.band.first{border-top:0}
 h2{font-family:var(--disp);font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:clamp(1.5rem,4.4vw,2.15rem);margin:0 0 8px;color:var(--bone)}
+main h1{font-family:var(--disp);font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:clamp(1.5rem,4.4vw,2.15rem);margin:0 0 8px;color:var(--bone)}
 .kicker{font-family:var(--disp);text-transform:uppercase;letter-spacing:.24em;font-size:.78rem;color:var(--brass);margin:0 0 14px}
 p{margin:12px 0}
 .quote{border-left:3px solid var(--brass);padding:6px 0 6px 18px;margin:26px 0;color:var(--bone);font-style:italic}
