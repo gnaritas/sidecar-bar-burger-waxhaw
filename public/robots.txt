@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sidecar-bar-burger-waxhaw-demo.up.railway.app/sitemap.xml

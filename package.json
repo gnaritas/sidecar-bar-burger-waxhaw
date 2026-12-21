@@ -1,0 +1,7 @@
+{
+  "name": "sidecar-bar-burger-waxhaw",
+  "version": "1.0.0",
+  "description": "Sidecar Bar & Burger — bar-centric smash burger spot, 401 E South Main St, Waxhaw NC — static site + contact relay",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" }
+}

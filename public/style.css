@@ -1,0 +1,110 @@
+/* Sidecar Bar & Burger — Waxhaw, NC · hand-rolled, no frameworks (BUILT-2026-12-21) */
+:root{
+  --soot:#17140f; --soot2:#221d16; --bone:#efe6d2; --bone-dim:#c8bda6;
+  --brass:#d2a94f; --brick:#9a4432; --rule:rgba(239,230,210,.18);
+  --disp:"Arial Narrow","Franklin Gothic Medium","Haettenschweiler","Impact",sans-serif;
+  --body:Georgia,"Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--soot);color:var(--bone);font-family:var(--body);font-size:17px;line-height:1.65;overflow-x:hidden}
+a{color:var(--brass);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:8px;top:8px;background:var(--brass);color:var(--soot);padding:6px 10px;z-index:9}
+
+/* header */
+header.site{border-bottom:1px solid var(--rule);background:var(--soot)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:14px 22px;max-width:1080px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:12px;color:var(--bone)}
+.brand b{font-family:var(--disp);font-weight:700;text-transform:uppercase;letter-spacing:.09em;font-size:1.32rem;display:block;line-height:1.1}
+.brand small{display:block;font-family:var(--body);text-transform:uppercase;letter-spacing:.14em;font-size:.62rem;color:var(--bone-dim)}
+svg.mark{width:44px;height:44px;flex:none}
+nav.links{display:flex;gap:6px;flex-wrap:wrap}
+nav.links a{color:var(--bone);font-family:var(--disp);text-transform:uppercase;letter-spacing:.11em;font-size:.95rem;padding:8px 10px;border:1px solid transparent;border-radius:4px}
+nav.links a:hover{color:var(--brass);border-color:var(--rule);text-decoration:none}
+
+/* hero */
+.hero{padding:84px 22px 70px;text-align:center;background:
+  radial-gradient(1100px 460px at 50% -80px, rgba(210,169,79,.13), transparent 70%),
+  repeating-linear-gradient(0deg, transparent 0 46px, rgba(239,230,210,.045) 46px 47px),
+  var(--soot)}
+.wordmark{font-family:var(--disp);font-weight:700;text-transform:uppercase;letter-spacing:.13em;font-size:clamp(3.4rem,10.5vw,7.2rem);line-height:.95;margin:0;color:var(--bone);text-shadow:0 2px 0 rgba(0,0,0,.55)}
+.wordmark span{color:var(--brass)}
+.tagline{font-family:var(--disp);text-transform:uppercase;letter-spacing:.3em;font-size:clamp(.8rem,2.3vw,1.05rem);color:var(--bone-dim);margin:14px 0 0}
+.lede{max-width:640px;margin:26px auto 0;color:var(--bone);font-size:clamp(1.02rem,2.4vw,1.18rem)}
+.hero .btns{margin-top:34px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+/* buttons */
+.btn{display:inline-block;font-family:var(--disp);text-transform:uppercase;letter-spacing:.11em;font-size:1rem;padding:13px 26px;border-radius:4px;border:1px solid var(--rule);color:var(--bone);background:transparent}
+.btn:hover{text-decoration:none;border-color:var(--brass);color:var(--brass)}
+.btn.butter{background:var(--brass);color:var(--soot);border-color:var(--brass);font-weight:700}
+.btn.butter:hover{color:var(--soot);background:#e2ba5f}
+
+/* rails divider */
+.rails{height:14px;margin:8px auto 0;max-width:1080px;opacity:.6;background:
+  repeating-linear-gradient(90deg, rgba(239,230,210,.28) 0 26px, transparent 26px 44px),
+  linear-gradient(var(--bone-dim),var(--bone-dim)) 0 3px/100% 2px no-repeat,
+  linear-gradient(var(--bone-dim),var(--bone-dim)) 0 9px/100% 2px no-repeat}
+
+/* sections */
+section.band{padding:64px 0;border-top:1px solid var(--rule)}
+section.band.first{border-top:0}
+h2{font-family:var(--disp);font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:clamp(1.5rem,4.4vw,2.15rem);margin:0 0 8px;color:var(--bone)}
+.kicker{font-family:var(--disp);text-transform:uppercase;letter-spacing:.24em;font-size:.78rem;color:var(--brass);margin:0 0 14px}
+p{margin:12px 0}
+.quote{border-left:3px solid var(--brass);padding:6px 0 6px 18px;margin:26px 0;color:var(--bone);font-style:italic}
+.quote cite{display:block;font-style:normal;font-family:var(--disp);text-transform:uppercase;letter-spacing:.14em;font-size:.74rem;color:var(--bone-dim);margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:26px}
+.card{background:var(--soot2);border:1px solid var(--rule);border-radius:8px;padding:22px}
+.card h3{font-family:var(--disp);text-transform:uppercase;letter-spacing:.08em;font-size:1.14rem;margin:0 0 8px;color:var(--brass)}
+.card p{margin:6px 0;color:var(--bone)}
+
+/* chalkboard menu */
+.menu-board{background:var(--soot2);border:1px solid var(--rule);border-radius:10px;padding:30px 28px;max-width:720px;margin:28px auto 0;position:relative}
+.menu-board:before{content:"";position:absolute;inset:8px;border:1px dashed rgba(239,230,210,.22);border-radius:6px;pointer-events:none}
+.menu-board h3{font-family:var(--disp);text-transform:uppercase;letter-spacing:.1em;font-size:1.3rem;color:var(--bone);text-align:center;margin:0 0 4px}
+.menu-board .sub{text-align:center;color:var(--bone-dim);font-style:italic;margin:0 0 20px}
+.mrow{display:flex;align-items:baseline;gap:10px;margin:14px 0}
+.mrow .nm{font-weight:700;letter-spacing:.02em}
+.mrow .dots{flex:1;border-bottom:2px dotted rgba(239,230,210,.3);transform:translateY(-5px)}
+.mrow .pr{font-family:var(--disp);font-size:1.15rem;color:var(--brass);letter-spacing:.05em}
+.mrow .dsc{display:block;flex-basis:100%;color:var(--bone-dim);font-size:.95rem}
+.mnote{text-align:center;color:var(--bone-dim);font-size:.95rem;margin-top:22px}
+
+/* hours table */
+table.hours{border-collapse:collapse;margin:22px 0 8px;width:100%;max-width:560px}
+table.hours th,table.hours td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--rule);font-size:1rem}
+table.hours th{font-family:var(--disp);text-transform:uppercase;letter-spacing:.12em;font-size:.82rem;color:var(--brass)}
+table.hours td:last-child{color:var(--bone)}
+table.hours tr.closed td{color:var(--bone-dim)}
+
+/* map */
+.mapbox{margin:26px 0 0;border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.mapbox iframe{display:block;width:100%;height:420px;border:0;filter:grayscale(.35) contrast(1.05)}
+
+/* forms */
+form.card{display:grid;gap:14px;max-width:640px}
+label{font-family:var(--disp);text-transform:uppercase;letter-spacing:.11em;font-size:.82rem;color:var(--brass)}
+input,select,textarea{width:100%;margin-top:6px;background:var(--soot);color:var(--bone);border:1px solid var(--rule);border-radius:5px;padding:12px;font-family:var(--body);font-size:1rem}
+textarea{min-height:140px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--brass);border-color:transparent}
+
+/* footer */
+footer.site{border-top:1px solid var(--rule);background:var(--soot2);margin-top:40px}
+.footline{padding:34px 22px 40px;max-width:1080px;margin:0 auto;color:var(--bone-dim);font-size:.95rem;line-height:1.9}
+.footline b{color:var(--bone);font-family:var(--disp);letter-spacing:.09em;text-transform:uppercase}
+
+/* gph gallery (injected later if shop photos land) */
+section.gph-sec{padding:64px 0;border-top:1px solid var(--rule)}
+.gph-sec .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:22px}
+.gph-sec .row img{width:100%;height:230px;object-fit:cover;border-radius:8px;border:1px solid var(--rule)}
+
+@media (max-width:640px){
+  .hero{padding:56px 18px 46px}
+  section.band{padding:48px 0}
+  .nav{padding:12px 16px}
+  .mapbox iframe{height:320px}
+  .menu-board{padding:22px 16px}
+}
