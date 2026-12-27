@@ -1,0 +1,30 @@
+{
+ "slug": "sidecar-bar-burger-waxhaw",
+ "biz": "Sidecar Bar & Burger",
+ "detail_name": "Sidecar Bar \\u0026 Burger",
+ "matched_name": "Sidecar Bar & Burger",
+ "matched_addr": "401a E South Main St, Waxhaw, NC 28173",
+ "fid": "0x88542b00025fe783:0xdec472db4df813df",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-27T04:32:19-0800",
+ "count": 2,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgEJBaE31ceNPdPYRbZ8NDxDbbJr9lwBHVneA7FLxuzMPrzBUIYgrfUM6Moee1byorhWUSP1LLZWD_ckZiL_FI-4z7lGddVPytgyuI9stemBZVHtLI7cHY_VtF9Z0gXY--wCSosl3A54tI=w900-h675-p-k-no",
+   "bytes": 117291,
+   "w": 900,
+   "h": 675,
+   "sha256": "bbc628f72d569ac1"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiiYDNDKNq8jKGJ6qL3VIpg0rVxhigcZcjBNAOqJ0Kf8-txxiQ_tRQM1Q4L-IZHhz2h4slFYlzIk3wbxycHmjdVfhU9eKpn0KGn7t8c6sFTqK4Wp6S4f7BuJcvB_BWYy-Hpuemgt76DO4Ri=w900-h675-p-k-no",
+   "bytes": 144909,
+   "w": 900,
+   "h": 675,
+   "sha256": "bd21b8342bb72920"
+  }
+ ],
+ "photos_available_on_listing": 2
+}
