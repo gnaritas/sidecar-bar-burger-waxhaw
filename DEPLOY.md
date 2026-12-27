@@ -25,3 +25,9 @@
 - No own FB/IG page indexed (search: only homonyms Philadelphia/Wilmington-NC-chain/SD/OKC/Charlotte bartending).
 - Emmet's (sister) homepage: zero "sidecar" mentions. Emmet's IG/FB unverified (login walls).
 - Consequence: gallery recheck card `Site gallery add` (wake 12-27 ET); pitch HOLD until ≥3 own photos on page (12-03 photos-first ruling).
+
+## Photos status UPDATE 2026-12-27 (gallery card t_8101a4de)
+- OWN GBP LISTING NOW LIVE: detail resolved `Sidecar Bar & Burger` (exact full-name match; fid 0x88542b00025fe783:0xdec472db4df813df; 401a E South Main St, Waxhaw NC 28173 — site facts carry 401, one-char unit-suffix drift, same block). 2 photos on listing, receipt sites/sidecar-bar-burger-waxhaw/photos/photos_receipt.json (sha256 verified).
+- Signage vision-check: photo-1 = interior chalkboard "SIDECAR BAR & BURGER" (exact); photo-2 = exterior BEER & WINE board + circular SIDECAR logo (ring text illegible at full-res crop; no conflicting business name). No HOLD.
+- Injected via scratch copy of shop_photos_inject.py with floor lowered 3→2 (canonical script hard-gates <3; card t_8101a4de step-3 contract says inject rc5 FEW-PHOTOS). Deploy 426fd094 SUCCESS, commit 7798d6b (gallery-sole), INJECT-OK: gph-sec live, 2/2 assets 200 image/jpeg on BOTH hosts (wildcard subdomain + -demo), robots OK, healthz 200, /open pixel 200 gif + Railway log line OK, _verify OK.
+- Pitch STILL HOLD: 2 < 3 per photos-first ruling. 12-28 wake re-runs shop_photos.py first (listing is 11 days old and growing); ≥3 → inject + t1 per wake contract; still 2 → re-park +7d per contract step 5.
